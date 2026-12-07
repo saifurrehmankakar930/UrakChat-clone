@@ -1,0 +1,6 @@
+{
+  "name": "UrakChat",
+  "description": "UrakChat is a Gemini-powered AI chat workspace with real-time token streaming, PDF/TXT document context, conversation management, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
